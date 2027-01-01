@@ -23,7 +23,16 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/service/";
           },
-        },{
+        },{id: "news-one-paper-accepted-at-iclr-2027",
+          title: 'One paper accepted at ICLR 2027.',
+          description: "",
+          section: "News",},{id: "news-two-papers-accepted-at-neurips-2026",
+          title: 'Two papers accepted at NeurIPS 2026.',
+          description: "",
+          section: "News",},{id: "news-i-received-an-award-for-my-dissertation",
+          title: 'I received an award for my dissertation.',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
